@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ee">
+  <meta name="description" content="A playful Australian money maths game for Year 3. Practise prices, change and shopping budgets at the Pocket Money Fair.">
+  <title>Pocket Money Fair · Year 3 money practice</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><a class="brand" href="./"><span class="brand-icon">p<span>$</span></span><span>Pocket Money <b>Fair</b></span></a><span class="year-tag">YEAR 3 <span>•</span> MONEY MATHS</span><button id="help" class="quiet">Grown-up guide <span aria-hidden="true">↗</span></button></header>
+  <main>
+    <section class="intro"><div><div class="eyebrow">A LITTLE SHOPPING. A LOT OF LEARNING.</div><h1>Small coins.<br>Big <em>adventures.</em></h1><p>Step right up! Explore the toy stall<br class="desktop"> and put your money skills to the test.</p></div><div class="intro-art" aria-hidden="true"><span class="orbit o1">✦</span><span class="orbit o2">✧</span><div class="coin big">$<span>2</span></div><div class="coin small">50<span>c</span></div><span class="art-note">Every cent counts!</span></div></section>
+    <div class="toolbar"><div class="mode-tabs" role="group" aria-label="Difficulty"><button data-level="starter" aria-pressed="true">Little spender <span>Up to $5</span></button><button data-level="explorer" aria-pressed="false">Money explorer <span>Up to $10</span></button></div><div class="best"><span aria-hidden="true">✦</span> Best round <b id="best">—</b><span class="best-total">/ 8</span></div></div>
+    <section id="game" aria-label="Money practice game"></section>
+    <section class="learning-strip"><span class="strip-icon" aria-hidden="true">↗</span><div><b>Little steps, real-world skills.</b><p>Read prices. Work out change. Make a budget stretch.</p></div><span class="currency-note">Australian dollars & cents<br><b>$1 = 100 cents</b></span></section>
+  </main>
+  <footer><span>Made for curious little minds. <b>focusin studio</b></span><span>Independent NAPLAN-style practice · Not an official NAPLAN resource.</span></footer>
+  <dialog id="guide" aria-labelledby="guide-title"><button id="close-guide" class="dialog-close" aria-label="Close guide">×</button><div class="eyebrow">FOR THE GROWN-UPS</div><h2 id="guide-title">A little practice goes a long way.</h2><p>Each round has 8 original questions: matching a price to a budget, finding change, finding how much more is needed, and choosing two different items that use an exact budget.</p><p>Encourage your child to read the price tags and use <b>$1 = 100 cents</b>. The coin tray is optional working space. Hints and retries are always available; each question earns a star when answered correctly on the first try without a hint.</p><p>Little spender uses amounts up to $5. Money explorer goes up to $10. Prices and questions change with every round. There is no timer.</p><p>Only best scores are saved in this browser. No account, ads or personal information required.</p><a href="https://www.australiancurriculum.edu.au/resources/work-samples/mathematics/year-3/ws03-tuck-shop-lunch/" target="_blank" rel="noreferrer">Year 3 money skills in the Australian Curriculum ↗</a></dialog>
+  <script type="module" src="./app.js"></script>
+</body></html>
