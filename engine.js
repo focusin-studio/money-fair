@@ -24,7 +24,8 @@ export function makeRound(level='starter', random=Math.random){
       return {type,budget,target,answer,prompt:`You buy the ${target.name.toLowerCase()}. How much money is left?`,hint:`Start at ${price(target.cents)} and count up to ${money(budget)}. Or subtract the price from your budget.`,explanation:`${money(budget)} − ${money(target.cents)} = ${money(answer)}. You have ${price(answer)} left.`};
     }
     if(type==='more'){
-      const budget=Math.max(0,target.cents-(level==='explorer'?75:50)),answer=target.cents-budget;
+      const gaps=(level==='explorer'?[25,50,75,125,150,200]:[10,20,30,50,70,100]).filter(n=>n<=target.cents);
+      const answer=gaps[Math.floor(random()*gaps.length)],budget=target.cents-answer;
       return {type,budget,target,answer,prompt:`You want the ${target.name.toLowerCase()}. How much more money do you need?`,hint:`The toy costs ${price(target.cents)}. Find the difference between its price and your budget.`,explanation:`${money(target.cents)} − ${money(budget)} = ${money(answer)}. You need ${price(answer)} more.`};
     }
     const pairs=[];for(let a=0;a<items.length;a++)for(let b=a+1;b<items.length;b++)if(items[a].cents+items[b].cents<=max)pairs.push([items[a],items[b]]);
